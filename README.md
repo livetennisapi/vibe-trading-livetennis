@@ -87,8 +87,9 @@ The price loader needs **no key**. The optional live-state enrichment uses the
 Live Tennis API **free keyed tier**: 30 req/min, 100 req/day — live scores
 (score / server / break-point), players (including current ranking), fixtures,
 usage. 100/day is a develop-and-test or ~15-minute-cadence budget, not continuous
-fast polling. Completed-match history and point-by-point are Basic; the
-market-prices feed is Pro; model win-probability and in-play stats are Ultra.
+fast polling. Completed-match history and point-by-point are Basic. Match
+events, the market-prices feed, model win-probability and in-play stats are
+Ultra. Pro is the Basic data with 10,000 calls a day and 300 a minute.
 This package requires none of them — market prices come from Polymarket's public
 API and enrichment uses only free-tier endpoints. Free keys:
 https://livetennisapi.com/subscribe/free

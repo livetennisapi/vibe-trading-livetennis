@@ -116,9 +116,10 @@ which returns `None` rather than guessing when the evidence is ambiguous
   (score / server / break-point state), players (including current ranking),
   fixtures, usage. 100/day is a develop-and-test or ~15-minute-cadence budget,
   **not** continuous fast polling.
-- **Paid**: completed-match history and point-by-point (Basic), match events and
-  the market-prices feed (Pro), model **win-probability** and in-play stats
-  (Ultra). This package does **not** require any paid capability — market prices
+- **Paid**: completed-match history and point-by-point (Basic). Ultra adds
+  match events, the market-prices feed, model **win-probability** and in-play
+  stats. Pro is the Basic data with 10,000 calls a day and 300 a minute.
+  This package does **not** require any paid capability — market prices
   come from Polymarket's public API, and live state uses only free-tier
   endpoints.
 

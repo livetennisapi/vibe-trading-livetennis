@@ -15,7 +15,7 @@ from .loader import DataLoader, points_to_ohlc, validate_ohlc
 from .matching import MatchDecision, fold_name, match_players, name_similarity
 from .register import register
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 __all__ = [
     "__version__",
