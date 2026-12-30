@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "vibe-trading-livetennis"
-version = "0.1.0"
+version = "0.1.1"
 description = "A Vibe-Trading data loader for tennis event-market price series (Polymarket, public + keyless), with optional Live Tennis API live-state enrichment. Observe-only."
 readme = "README.md"
 requires-python = ">=3.11"
